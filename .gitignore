@@ -21,3 +21,6 @@ npm-debug.log*
 
 # npm
 *.tgz
+
+# local verification/proof artifacts — never commit, never upload
+.proof/
