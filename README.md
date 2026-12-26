@@ -10,7 +10,8 @@ This extension is inspired by and based on the cron scheduling feature from
 We thank the Kimi Code team for open-sourcing their implementation, which made
 this Pi adaptation possible. The original architecture, including the tick-loop
 scheduler, deterministic jitter, and prompt injection mechanism, was ported from
-Kimi Code's `packages/agent-core/src/tools/cron/` module.
+Kimi Code's `packages/agent-core/src/tools/cron/` module. The path is preserved in
+upstream history at commit 8250e590f: https://github.com/MoonshotAI/kimi-code/tree/8250e590f/packages/agent-core/src/tools/cron
 
 ## Usage
 
@@ -126,4 +127,4 @@ src/
 
 ## License
 
-[Apache-2.0](./LICENSE)
+Licensed under the [Apache 2.0-NC License](./LICENSE) (identifier: LicenseRef-Apache-2.0-NC; NC = No Claude, not Non-Commercial). Source-available, not OSI-approved open source. The license text comes from [try-works/apachenc](https://github.com/try-works/apachenc) with its optional automated-agent notice removed. Copyright 2026 fan56. Portions ported from Kimi Code are licensed under the MIT License; see [NOTICE](./NOTICE).

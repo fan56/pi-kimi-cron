@@ -1,0 +1,34 @@
+pi-kimi-cron
+Copyright 2026 fan56
+
+Except for the third-party code listed below, the project code is licensed under the Apache 2.0-NC License (LicenseRef-Apache-2.0-NC).
+
+This product includes code in `index.ts` ported from the cron module of Kimi Code
+(https://github.com/MoonshotAI/kimi-code, as of commit 8250e590f,
+packages/agent-core/src/tools/cron/ — tick-loop scheduler, deterministic jitter and
+prompt injection). That code was modified for this project: it was consolidated into a
+single file and adapted to the Pi extension API. The portions ported from Kimi Code
+remain available under the MIT License and are not subject to the No Claude exclusion of
+the Apache 2.0-NC License. The MIT License is reproduced below:
+
+MIT License
+
+Copyright (c) 2026 Moonshot AI
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

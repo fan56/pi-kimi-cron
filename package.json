@@ -22,7 +22,8 @@
     "index.ts",
     "dist",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "NOTICE"
   ],
   "scripts": {
     "clean": "rm -rf dist",
@@ -41,7 +42,7 @@
     "typescript": "^5.9.3"
   },
   "author": "fliu56",
-  "license": "Apache-2.0",
+  "license": "SEE LICENSE IN LICENSE",
   "publishConfig": {
     "access": "public"
   },
