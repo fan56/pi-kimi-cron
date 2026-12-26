@@ -1,11 +1,15 @@
 pi-kimi-cron
 Copyright 2026 fan56
 
-Except for the third-party contributions listed below, the project code is licensed under the Apache 2.0-NC License (LicenseRef-Apache-2.0-NC).
+Except for the third-party code listed below, the project code is licensed under the Apache 2.0-NC License (LicenseRef-Apache-2.0-NC).
 
-This product includes code ported from Kimi Code (https://github.com/MoonshotAI/kimi-code),
-from packages/agent-core/src/tools/cron/ (tick-loop scheduler, deterministic jitter and
-prompt injection). That code was received under the MIT License, which is reproduced below:
+This product includes code in `index.ts` ported from the cron module of Kimi Code
+(https://github.com/MoonshotAI/kimi-code, as of commit 8250e590f,
+packages/agent-core/src/tools/cron/ — tick-loop scheduler, deterministic jitter and
+prompt injection). That code was modified for this project: it was consolidated into a
+single file and adapted to the Pi extension API. The portions ported from Kimi Code
+remain available under the MIT License and are not subject to the No Claude exclusion of
+the Apache 2.0-NC License. The MIT License is reproduced below:
 
 MIT License
 
